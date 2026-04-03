@@ -1,0 +1,30 @@
+{
+  "weights": {
+    "Baker": 1.2,
+    "Dairy": 1.2,
+    "Food": 1.2,
+    "Gas Stations": 1.5,
+    "Highway Rest place": 2.5,
+    "Lidl": 1.2,
+    "Maintenance/Workshop": 1.2,
+    "Meat": 1.2,
+    "Other Customers": 1.2,
+    "Other Logistics": 1.2,
+    "Packaging": 1.2,
+    "Retailers": 1.2,
+    "Supermarket": 1.2,
+    "Terminals": 1.2,
+    "Transit Stations": 1.2,
+    "Unknown Locations": 4.0,
+    "Customer Locations": 1.0,
+    "BAT Locations": 1.0,
+    "Tobacco": 1.2,
+    "Pharmaceutical": 1.2,
+    "Secured Parking": 1.0,
+    "Airport Parking": 2.5,
+    "Airport Locations": 1.2,
+    "Precious Metals": 1.2,
+    "Bank": 1.2,
+    "Parking Place": 2.5
+  }
+}

@@ -1,0 +1,102 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background-color: #282c34;
+  color: white;
+}
+
+.App-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.status-section {
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 2px solid #61dafb;
+  border-radius: 8px;
+  background-color: rgba(97, 223, 251, 0.1);
+}
+
+.status-section h3 {
+  margin: 0;
+  color: #61dafb;
+}
+
+.message {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+button, .button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #61dafb;
+  color: #282c34;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, .button:hover {
+  background-color: #4fa9c7;
+}
+
+button:disabled {
+  background-color: #4a4a4a;
+  color: #808080;
+  cursor: not-allowed;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+.content {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Plotly chart container */
+.plot-container {
+  width: 100%;
+  height: 600px;
+  margin: 2rem 0;
+}
+
+/* Error and success messages */
+.error {
+  color: #ff6b6b;
+  background-color: rgba(255, 107, 107, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
+
+.success {
+  color: #4ecb71;
+  background-color: rgba(78, 203, 113, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
