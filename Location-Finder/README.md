@@ -101,9 +101,7 @@ Open http://localhost:3000 for frontend and http://localhost:8000 for API docs (
 
 ## Troubleshooting
 
-- `Error fetching locations: column locations.risk does not exist` => removed risk field; ensure no stale code uses it.
 - `Error upserting location: no unique or exclusion constraint matching ON CONFLICT` => now handled by application logic; if you want `upsert` path use unique constraint on `location`.
-- `Country unknown after upsert` => ensure country provided from UI country text field and persisted as `location_country` code.
 
 ## Project structure
 
