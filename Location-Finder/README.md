@@ -94,7 +94,6 @@ Open http://localhost:3000 for frontend and http://localhost:8000 for API docs (
   - `coordinates` (geo point or text)
   - `location_type` (text)
   - `country` (text)
-- Removed columns in this workspace: `risk`, `value_category`, `rfa_weights`, `location_group`.
 - If using native Supabase `upsert`, add unique constraint if desired:
   - `ALTER TABLE locations ADD CONSTRAINT locations_location_unique UNIQUE(location);
 `
@@ -122,7 +121,4 @@ Open http://localhost:3000 for frontend and http://localhost:8000 for API docs (
    - `npm run format`
 4. Commit and open PR
 
-## License
-
-MIT (or your preferred OSS license)
 
