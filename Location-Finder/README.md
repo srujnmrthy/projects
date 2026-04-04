@@ -71,7 +71,7 @@ Create `.env` and `.env.local` (not committed) with keys:
 ```bash
 # API (from repo root)
 cd api/lib
-uvicorn server:app --reload --host 0.0.0.0 --port 8000
+python server.py
 
 # Frontend (from repo root)
 npm run dev
