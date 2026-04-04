@@ -108,7 +108,6 @@ This project uses GPS tracking data from:
 - **License**: CC BY 4.0
 - **DOI**: 10.17632/xt69cnwh56.3
 - **Source**: https://data.mendeley.com/datasets/xt69cnwh56/3
-- **Repository**: https://github.com/ChullEPG/Bumpy-Ride
 
 The dataset contains high-resolution (1Hz) GPS tracking data for minibus taxi vehicles in South Africa, captured to study aggressive driving behavior and its effect on vehicle energy consumption for electric vehicle transition planning.
 
