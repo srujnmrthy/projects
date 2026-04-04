@@ -41,10 +41,6 @@ class LocationService {
     return countryCode || 'UNKNOWN';
   }
 
-  private getRfaWeight(locationCategory: string | null): number | null {
-    return configService.getRfaWeight(locationCategory);
-  }
-
   private prepareLocationData(
     location: string,
     coordinates: [number, number][],
