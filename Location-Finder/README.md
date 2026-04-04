@@ -98,6 +98,20 @@ Open http://localhost:3000 for frontend and http://localhost:8000 for API docs (
   - `ALTER TABLE locations ADD CONSTRAINT locations_location_unique UNIQUE(location);
 `
 
+## Data Attribution
+
+This project uses GPS tracking data from:
+
+**1Hz GPS Tracking Data** (Version 3, Published: May 2, 2024)
+- **Authors**: Christopher Hull, Johan Giliomee, Katherine Collett, Malcolm McCulloch, MJ Booysen
+- **Institutions**: University of Oxford, Stellenbosch University
+- **License**: CC BY 4.0
+- **DOI**: 10.17632/xt69cnwh56.3
+- **Source**: https://data.mendeley.com/datasets/xt69cnwh56/3
+- **Repository**: https://github.com/ChullEPG/Bumpy-Ride
+
+The dataset contains high-resolution (1Hz) GPS tracking data for minibus taxi vehicles in South Africa, captured to study aggressive driving behavior and its effect on vehicle energy consumption for electric vehicle transition planning.
+
 ## Troubleshooting
 
 - `Error upserting location: no unique or exclusion constraint matching ON CONFLICT` => now handled by application logic; if you want `upsert` path use unique constraint on `location`.
