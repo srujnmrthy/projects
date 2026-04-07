@@ -98,7 +98,7 @@ Open http://localhost:3000 for frontend and http://localhost:8000 for API docs (
   - `ALTER TABLE locations ADD CONSTRAINT locations_location_unique UNIQUE(location);
 `
 
-## Data Attribution
+## Data Attribution & Input Format
 
 This project uses GPS tracking data from:
 
@@ -110,6 +110,17 @@ This project uses GPS tracking data from:
 - **Source**: https://data.mendeley.com/datasets/xt69cnwh56/3
 
 The dataset contains high-resolution (1Hz) GPS tracking data for minibus taxi vehicles in South Africa, captured to study aggressive driving behavior and its effect on vehicle energy consumption for electric vehicle transition planning.
+
+### Input Dataset Requirements
+
+The dataset has been **preprocessed to suit the application's input requirements**. When uploading CSV or Parquet files, ensure they contain the following columns:
+
+- **Timestamp** - Date and time of the GPS reading (parsed to ISO 8601 format)
+- **Latitude** - Geographic latitude coordinate (decimal degrees)
+- **Longitude** - Geographic longitude coordinate (decimal degrees)
+- **Speed** (optional) - Velocity in km/h or m/s
+
+The application's backend will automatically process and validate these columns during file upload and make them available for filtering, visualization, and geofence operations.
 
 ## Troubleshooting
 
