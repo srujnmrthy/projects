@@ -1,3 +1,11 @@
+<img width="1911" height="991" alt="image" src="https://github.com/user-attachments/assets/72c9eed3-4c18-44ed-a6fa-cd3a9655dc78" />
+
+<img width="1915" height="939" alt="image" src="https://github.com/user-attachments/assets/704f1686-6ac6-4eea-a052-4169501d14bd" />
+
+<img width="1911" height="938" alt="image" src="https://github.com/user-attachments/assets/46ff3e85-a8f5-4f49-a96a-4945f30c11e0" />
+
+<img width="1915" height="943" alt="image" src="https://github.com/user-attachments/assets/c41dc5c4-ae1c-4de4-a852-fe506fe18efe" />
+
 # Location Finder
 
 Location Finder is a full-stack web application for managing and visualizing location and geofence data, supporting CSV and Parquet GPS imports, geofence creation, updates, and location lookup.
